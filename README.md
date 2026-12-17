@@ -1,4 +1,4 @@
-# Cisco Workspace App Download for Windows 10/11 — Setup Guide
+# Cisco Workspace App Download for Windows 10/11
 
 ![version](https://img.shields.io/badge/version-Latest-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4) ![guide](https://img.shields.io/badge/guide-Windows_setup-informational)
 
@@ -52,23 +52,23 @@ More Windows package notes: [softnuvia.pro](https://softnuvia.pro/cisco-workspac
 
 > Screenshots show the Windows UI; labels can vary by build.
 
-![Cisco Workspace App Windows UI — cwa-apps.jpg](https://raw.githubusercontent.com/dhmbmrup/cisco-workspace-app-guide/main/docs/images/cwa-apps.jpg)
+![Cisco Workspace App Windows UI — cwa-apps.jpg](https://raw.githubusercontent.com/dhmbmrup/cisco-workspace-app-download/main/docs/images/cwa-apps.jpg)
 
 *Cisco Workspace App interface screenshot (cwa-apps.jpg).*
 
-![Cisco Workspace App Windows UI — cwa-home.jpg](https://raw.githubusercontent.com/dhmbmrup/cisco-workspace-app-guide/main/docs/images/cwa-home.jpg)
+![Cisco Workspace App Windows UI — cwa-home.jpg](https://raw.githubusercontent.com/dhmbmrup/cisco-workspace-app-download/main/docs/images/cwa-home.jpg)
 
 *Cisco Workspace App interface screenshot (cwa-home.jpg).*
 
-![Cisco Workspace App Windows UI — cwa-meet.jpg](https://raw.githubusercontent.com/dhmbmrup/cisco-workspace-app-guide/main/docs/images/cwa-meet.jpg)
+![Cisco Workspace App Windows UI — cwa-meet.jpg](https://raw.githubusercontent.com/dhmbmrup/cisco-workspace-app-download/main/docs/images/cwa-meet.jpg)
 
 *Cisco Workspace App interface screenshot (cwa-meet.jpg).*
 
-![Cisco Workspace App Windows UI — cwa-notify.jpg](https://raw.githubusercontent.com/dhmbmrup/cisco-workspace-app-guide/main/docs/images/cwa-notify.jpg)
+![Cisco Workspace App Windows UI — cwa-notify.jpg](https://raw.githubusercontent.com/dhmbmrup/cisco-workspace-app-download/main/docs/images/cwa-notify.jpg)
 
 *Cisco Workspace App interface screenshot (cwa-notify.jpg).*
 
-![Cisco Workspace App Windows UI — cwa-settings.jpg](https://raw.githubusercontent.com/dhmbmrup/cisco-workspace-app-guide/main/docs/images/cwa-settings.jpg)
+![Cisco Workspace App Windows UI — cwa-settings.jpg](https://raw.githubusercontent.com/dhmbmrup/cisco-workspace-app-download/main/docs/images/cwa-settings.jpg)
 
 *Cisco Workspace App interface screenshot (cwa-settings.jpg).*
 
@@ -96,8 +96,8 @@ Feature set depends on the Cisco tenant configuration. Personal free accounts an
 ## Useful Links
 
 - ⬇ **[Cisco Workspace App download (this site)](https://softnuvia.pro/cisco-workspace-app/)** — Windows package + setup notes
-- 📄 **[GitHub Pages mirror](https://dhmbmrup.github.io/cisco-workspace-app-guide/)** — Indexed HTML guide
-- 📦 **[Source README repo](https://github.com/dhmbmrup/cisco-workspace-app-guide)** — This documentation repository
+- 📄 **[GitHub Pages mirror](https://dhmbmrup.github.io/cisco-workspace-app-download/)** — Indexed HTML guide
+- 📦 **[Source README repo](https://github.com/dhmbmrup/cisco-workspace-app-download)** — This documentation repository
 
 ## Disclaimer
 
