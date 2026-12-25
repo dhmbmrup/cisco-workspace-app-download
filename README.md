@@ -9,7 +9,7 @@ Want a **Cisco Workspace download** for Windows? **Cisco Workspace App** brings 
 If you searched for **cisco workspace download**, **cisco workspace app**, or a short **cisco download** for desktops, use the steps below instead of scavenging random mirrors.
 
 <p align="center">
-  <a href="https://softnuvia.pro/cisco-workspace-app/">
+  <a href="https://www.webex.com/downloads.html">
     <img src="https://img.shields.io/badge/DOWNLOAD-Cisco_Workspace_App_Windows-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="cisco workspace download for Windows">
   </a>
 </p>
@@ -38,7 +38,7 @@ If you searched for **cisco workspace download**, **cisco workspace app**, or a 
 3. Sign in with your organization account after launch.
 4. Open a test meeting and verify mic, speaker, and camera permissions.
 
-More Windows package notes: [softnuvia.pro](https://softnuvia.pro/cisco-workspace-app/).
+More Windows package notes: [Webex download](https://www.webex.com/downloads.html).
 
 ## What it does
 
@@ -95,7 +95,7 @@ Feature set depends on the Cisco tenant configuration. Personal free accounts an
 
 ## Useful Links
 
-- ⬇ **[Cisco Workspace App download (this site)](https://softnuvia.pro/cisco-workspace-app/)** — Windows package + setup notes
+- ⬇ **[Cisco Workspace App download (official)](https://www.webex.com/downloads.html)** — Windows package + setup notes
 - 📄 **[GitHub Pages mirror](https://dhmbmrup.github.io/cisco-workspace-app-download/)** — Indexed HTML guide
 - 📦 **[Source README repo](https://github.com/dhmbmrup/cisco-workspace-app-download)** — This documentation repository
 
